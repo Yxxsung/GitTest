@@ -18,3 +18,4 @@ if __name__ == '__main__':
 #account seems to be connected, commits seem to be going through, but not pushes.
 #I had to 'define remote' by putting the name and url of the repo I created ON GITHUB SITE
 #It is committing to a branch called Master. I want to change it to main
+#I changed the main branch to 'master' now lets see what happens
