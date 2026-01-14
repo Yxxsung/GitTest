@@ -16,3 +16,4 @@ if __name__ == '__main__':
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
 #adding a comment to test push 10:04am
 #account seems to be connected, commits seem to be going through, but not pushes.
+#I had to 'define remote' by putting the name and url of the repo I created ON GITHUB SITE
